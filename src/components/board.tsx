@@ -83,7 +83,7 @@ export function Board({ mind = false }: { mind?: boolean }) {
   const last = typeof state.last === "number" ? state.last : null;
 
   return (
-    <div ref={wrap} className="flex min-h-0 min-w-0 flex-1 items-center justify-center">
+    <div ref={wrap} className="flex h-full w-full min-h-64 min-w-0 items-center justify-center">
       <svg
         ref={svgRef}
         width={side}

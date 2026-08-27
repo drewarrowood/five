@@ -103,8 +103,8 @@ function Table() {
         </div>
       </header>
 
-      <div className="mx-auto flex w-full max-w-lg min-h-0 flex-1 flex-col md:max-w-4xl md:grid md:grid-cols-[1fr_18rem] md:items-stretch md:gap-8">
-        <div className="mt-3 min-h-0 flex-1 md:mt-4">
+      <div className="mx-auto flex w-full min-h-0 max-w-lg flex-1 flex-col md:max-w-4xl md:grid md:grid-cols-[1fr_18rem] md:items-stretch md:gap-8">
+        <div className="mt-3 min-h-64 flex-1 md:mt-4">
           <Board />
         </div>
         <div className="mt-3 flex flex-col md:mt-4">

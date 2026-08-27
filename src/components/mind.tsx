@@ -57,10 +57,10 @@ export function Mind() {
         </button>
       </header>
 
-      <div className="mx-auto mt-4 w-full max-w-lg flex-1 md:grid md:max-w-4xl md:grid-cols-[1fr_18rem] md:gap-8">
-        <div className="flex min-h-0 flex-col">
+      <div className="mx-auto mt-4 flex w-full min-h-0 max-w-lg flex-1 flex-col md:max-w-4xl md:grid md:grid-cols-[1fr_18rem] md:items-stretch md:gap-8">
+        <div className="flex min-h-0 flex-1 flex-col">
           <EvalBar value={evalV} t={bar} />
-          <div className="mt-3 min-h-0 flex-1">
+          <div className="mt-3 min-h-64 flex-1">
             <Board mind />
           </div>
         </div>

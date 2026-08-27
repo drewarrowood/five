@@ -2,15 +2,11 @@
 
 A 5×5 game of Go that explains itself as you play.
 
-Black sits. White thinks. The board is small enough to hold — liberties, atari, capture, ko, two eyes, and Chinese counting, told as you place stones.
+**Play in the browser — nothing to install:**  
+https://drewarrowood.github.io/five/
 
-Watch them play. Open the mind and see White search: depth, a heatmap of candidates, the parts of the evaluation, a principal variation.
+Black sits. White thinks. Liberties, atari, capture, ko, two eyes, and Chinese counting, told as you place stones.
 
-## Run locally
+Watch them play. Open the mind and see White search.
 
-```bash
-npm install
-npm run dev
-```
-
-You play Black. Pass when the position is finished. Two passes ends the game.
+Same hosting as [orrery](https://github.com/drewarrowood/orrery): plain files on `main` (`docs/`), GitHub Pages, no server.
